@@ -1,0 +1,12 @@
+.sindhu-margin{
+    margin-top: 100px;
+    margin-left: 300px;
+    margin-right: 600px;
+}
+.button-with-space {
+    margin-right: 10px; /* Adjust the value as needed (e.g., px, em, %) */
+     margin-left: 310px;
+}
+.textcolor{
+    color: red;
+}
