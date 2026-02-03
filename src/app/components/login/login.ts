@@ -21,8 +21,8 @@ export class Login {
 
     console.log("username--->"+this.username);
      console.log("password--->"+this.password);
-
-     this.apiService.getData(this.username,this.password).subscribe({
+ this.router.navigate(['/home']);
+    /* this.apiService.getData(this.username,this.password).subscribe({
       next: (data) => {
         this.apiData = data;
         console.log('Fetched data:', this.apiData);
@@ -46,7 +46,7 @@ export class Login {
       complete: () => {
         console.log('API call completed');
       }
-    })
+    })*/
   }
 
 }

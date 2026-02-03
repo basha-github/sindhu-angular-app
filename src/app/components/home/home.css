@@ -1,0 +1,47 @@
+.navbar-custom {
+      background-color: #7b2c2c; /* brown reddish */
+    }
+
+
+
+    .navbar-custom .nav-link,
+    .navbar-custom .navbar-brand {
+      color: #ffffff;
+      
+    }
+
+    .navbar-custom .nav-link:hover,
+    .navbar-custom .dropdown-item:hover {
+      color: #ffd6d6;
+    }
+
+    .dropdown-menu {
+      background-color: #7b2c2c;
+    }
+
+    .dropdown-item {
+      color: #ffffff;
+    }
+
+    .searchMargin{
+      margin-top: 20px;
+    }
+    .bannerHeight{
+      height: 100px;
+    }
+
+    .dropDownSpace{
+      margin-top: 60px;
+      margin-left: 420px;
+    }
+
+     .userNameSpace{
+      margin-top: 5px;
+    }
+
+    .userNameSpace1{
+      margin-top: 30px;
+    }
+    .buttonRightSpace{
+      margin-right: 30px;
+    }
